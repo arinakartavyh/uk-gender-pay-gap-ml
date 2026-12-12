@@ -1,0 +1,7 @@
+model_a,model_b,mae_a_minus_b,ci_low,ci_high
+Baseline (median),Ensemble (PyTorch MLP + CatBoost),5.74,5.395,6.056
+Linear regression (coursework features),sklearn MLP (coursework),1.067,0.887,1.243
+sklearn MLP (coursework),CatBoost,0.25,0.137,0.363
+sklearn MLP (coursework),PyTorch MLP,0.186,0.06,0.31
+sklearn MLP (coursework),Ensemble (PyTorch MLP + CatBoost),0.33,0.219,0.435
+CatBoost,Ensemble (PyTorch MLP + CatBoost),0.08,0.019,0.139

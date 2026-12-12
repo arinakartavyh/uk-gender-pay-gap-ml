@@ -1,0 +1,6 @@
+,n,MAE Baseline (median),MAE sklearn MLP (coursework),MAE Ensemble (PyTorch MLP + CatBoost)
+<10% women,66,11.15,5.96,5.68
+10-30%,541,10.68,5.11,4.87
+30-70%,1122,9.86,5.15,4.9
+70-90%,454,14.16,7.16,6.49
+>90% women,54,17.62,12.34,12.34

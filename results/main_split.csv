@@ -1,0 +1,10 @@
+,MAE,RMSE,MedAE,R2,Bias
+Baseline (median),11.158,15.133,8.0,-0.049,-3.264
+Linear regression (coursework features),6.814,10.106,4.695,0.532,-0.155
+sklearn MLP (coursework),5.747,8.957,3.581,0.633,0.297
+Linear regression,6.574,9.75,4.452,0.565,-0.068
+sklearn MLP,5.674,8.958,3.447,0.633,-0.253
+HistGradientBoosting,5.519,8.958,3.182,0.633,-0.651
+CatBoost,5.497,8.909,3.197,0.637,-0.663
+PyTorch MLP,5.561,8.887,3.338,0.638,-0.684
+Ensemble (PyTorch MLP + CatBoost),5.418,8.771,3.149,0.648,-0.674

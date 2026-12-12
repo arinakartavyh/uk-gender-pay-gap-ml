@@ -1,0 +1,31 @@
+model,params,cv_mae,cv_std
+catboost,"{'depth': 6, 'learning_rate': 0.03, 'l2_leaf_reg': 3}",5.4396,0.1387
+catboost,"{'depth': 6, 'learning_rate': 0.03, 'l2_leaf_reg': 10}",5.4486,0.1336
+catboost,"{'depth': 8, 'learning_rate': 0.03, 'l2_leaf_reg': 3}",5.4571,0.1336
+catboost,"{'depth': 8, 'learning_rate': 0.03, 'l2_leaf_reg': 10}",5.4647,0.1294
+catboost,"{'depth': 6, 'learning_rate': 0.05, 'l2_leaf_reg': 3}",5.4685,0.1268
+catboost,"{'depth': 6, 'learning_rate': 0.05, 'l2_leaf_reg': 10}",5.4718,0.1326
+catboost,"{'depth': 4, 'learning_rate': 0.03, 'l2_leaf_reg': 10}",5.4935,0.1316
+catboost,"{'depth': 4, 'learning_rate': 0.03, 'l2_leaf_reg': 3}",5.4952,0.14
+catboost,"{'depth': 4, 'learning_rate': 0.05, 'l2_leaf_reg': 10}",5.4954,0.1429
+catboost,"{'depth': 8, 'learning_rate': 0.05, 'l2_leaf_reg': 3}",5.4955,0.1351
+catboost,"{'depth': 8, 'learning_rate': 0.05, 'l2_leaf_reg': 10}",5.509,0.1367
+catboost,"{'depth': 4, 'learning_rate': 0.05, 'l2_leaf_reg': 3}",5.5188,0.1373
+mlp_torch,"{'hidden': (128, 64), 'dropout': 0.2, 'huber_delta': 0.3}",5.4621,0.1685
+mlp_torch,"{'hidden': (128, 64), 'dropout': 0.1, 'huber_delta': 0.3}",5.4666,0.1775
+mlp_torch,"{'hidden': (256, 128, 64), 'dropout': 0.2, 'huber_delta': 0.3}",5.5054,0.1573
+mlp_torch,"{'hidden': (256, 128, 64), 'dropout': 0.1, 'huber_delta': 0.3}",5.5143,0.1203
+mlp_torch,"{'hidden': (128, 64), 'dropout': 0.0, 'huber_delta': 0.3}",5.5152,0.1273
+mlp_torch,"{'hidden': (256, 128), 'dropout': 0.2, 'huber_delta': 0.3}",5.523,0.1604
+mlp_torch,"{'hidden': (256, 128), 'dropout': 0.1, 'huber_delta': 0.3}",5.5275,0.1147
+mlp_torch,"{'hidden': (128, 64), 'dropout': 0.2, 'huber_delta': 1.0}",5.5329,0.1563
+mlp_torch,"{'hidden': (256, 128, 64), 'dropout': 0.2, 'huber_delta': 1.0}",5.5357,0.1504
+mlp_torch,"{'hidden': (128, 64), 'dropout': 0.1, 'huber_delta': 1.0}",5.5372,0.1525
+mlp_torch,"{'hidden': (256, 128), 'dropout': 0.0, 'huber_delta': 0.3}",5.5474,0.0963
+mlp_torch,"{'hidden': (256, 128), 'dropout': 0.2, 'huber_delta': 1.0}",5.5625,0.1551
+mlp_torch,"{'hidden': (128, 64), 'dropout': 0.0, 'huber_delta': 1.0}",5.5693,0.1374
+mlp_torch,"{'hidden': (256, 128, 64), 'dropout': 0.0, 'huber_delta': 0.3}",5.5735,0.1013
+mlp_torch,"{'hidden': (256, 128), 'dropout': 0.1, 'huber_delta': 1.0}",5.5816,0.083
+mlp_torch,"{'hidden': (256, 128, 64), 'dropout': 0.1, 'huber_delta': 1.0}",5.5885,0.1232
+mlp_torch,"{'hidden': (256, 128, 64), 'dropout': 0.0, 'huber_delta': 1.0}",5.6047,0.0578
+mlp_torch,"{'hidden': (256, 128), 'dropout': 0.0, 'huber_delta': 1.0}",5.6337,0.1042
